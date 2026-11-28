@@ -5,7 +5,7 @@
           "name": "DirectX",
           "url": "https://download.microsoft.com/download/8/4/a/84a35bf1-dafe-4ae8-82af-ad2ae20b6b14/directx_Jun2010_redist.exe",
           "args": "/silent /install"
-        }
+        },
          {
           "id": "2",
           "name": "VisualC++",
